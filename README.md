@@ -1,16 +1,49 @@
-# live_notes
+# Live Notes
 
-A new Flutter project.
+Aplikasi catatan real-time yang dibangun dengan Flutter dan Firebase.
 
-## Getting Started
+## Fitur
 
-This project is a starting point for a Flutter application.
+- **Sinkronisasi Real-time**: Catatan diperbarui secara instan di semua perangkat menggunakan Cloud Firestore.
+- **Buat Catatan**: Tambahkan catatan baru dengan judul dan isi.
+- **Baca Catatan**: Lihat daftar semua catatan, diurutkan berdasarkan waktu terbaru.
+- **Hapus Catatan**: Hapus catatan yang tidak diinginkan dengan satu ketukan.
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Frontend**: Flutter
+- **Backend**: Firebase (Cloud Firestore)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Memulai
+
+### Prasyarat
+
+- Flutter SDK
+- Pengaturan Proyek Firebase
+
+### Instalasi
+
+1.  Clone repositori:
+    ```bash
+    git clone https://github.com/Joanilham/Geo-Note.git
+    ```
+2.  Masuk ke direktori proyek:
+    ```bash
+    cd live_notes
+    ```
+3.  Install dependencies:
+    ```bash
+    flutter pub get
+    ```
+4.  Jalankan aplikasi:
+    ```bash
+    flutter run
+    ```
+
+## Konfigurasi
+
+Proyek ini menggunakan `flutterfire` untuk konfigurasi Firebase. Pastikan Anda telah membuat `firebase_options.dart` untuk proyek Firebase Anda.
+
+```bash
+flutterfire configure
+```
